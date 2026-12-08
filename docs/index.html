@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>BeatBook — beat route and secondary-sales app for FMCG distributors · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app for small FMCG distributors and their beat salesmen: the day's ordered route, a per-store order form, an in-store stock check that suggests the order, and calls, productive calls and lines sold rolled up for the owner.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="BeatBook — beat route and secondary-sales app for FMCG distributors">
+<meta property="og:description" content="Replace the paper beat-book: today's shops in walking order, a shelf count and order at each one, and the owner's productivity and secondary-sales rollup. No server, no account.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">beat route &amp; secondary sales</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Retail &amp; distribution · India + Philippines</div>
+      <h1>BeatBook — beat route and secondary-sales app for FMCG distributors</h1>
+      <p class="lede">The beat salesman&rsquo;s paper book, on his phone: today&rsquo;s shops in walking order, a shelf count and an order at each one, and at the end of the day the numbers his owner actually asks for &mdash; calls, productive calls, lines sold and what sold where.</p>
+      <div class="who">
+        <span class="pill">Small FMCG distributors and super-stockists with 2&ndash;20 field salesmen</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">No account, no server</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>A distributor&rsquo;s salesmen each walk fixed <strong>beats</strong> &mdash; a run of shops covered on fixed weekdays. Today that plan lives in a paper beat-book, the orders come back on WhatsApp, and the owner cannot see which shops were skipped, which gave no order, or how many lines each call sold. BeatBook keeps all of that in one book on the phone.</p>
+        <ul>
+          <li><strong>The day&rsquo;s route, in order.</strong> Every beat assigned to the salesman for that weekday, shop by shop in walking order, with the next shop to visit at the top and each shop marked ordered, no order, closed or still to visit. Shops visited off the route are kept and flagged.</li>
+          <li><strong>A per-store order form.</strong> Every product on the list, the price snapshotted onto the order, a running count of lines, units, value and tax.</li>
+          <li><strong>An in-store stock check that suggests the order.</strong> Count the shelf; the app compares it with the last count and last order at that shop and suggests enough to cover another beat cycle, rounded up to whole cases.</li>
+          <li><strong>Productivity for the owner.</strong> Scheduled calls, calls, coverage, productive calls, strike rate, lines sold, lines per call and drop size &mdash; per salesman and in total, for today, the last seven days or the month.</li>
+          <li><strong>Secondary sales by product.</strong> Units, value and the number of shops buying each product, and a CSV register with one row per order line, the retailer&rsquo;s GSTIN/TIN, taxable value and tax.</li>
+          <li><strong>Phone to phone, with no server.</strong> The owner copies the set-up book to each salesman. At day end the salesman copies a <em>day file</em> and sends it from his own chat app; the owner pastes it in and it merges &mdash; safely, as often as you like.</li>
+        </ul>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Small FMCG distributors, sub-stockists and super-stockists in India and the Philippines &mdash; biscuits, soaps, beverages, staples &mdash; with two to twenty salesmen on fixed beats to kirana shops and sari-sari stores, who currently run on a paper beat-book and WhatsApp.</p>
+
+        <h2>The numbers, defined</h2>
+        <p>These are the field-sales terms FMCG principals and distributors use. They are conventions, not regulation, and the app uses exactly these definitions:</p>
+        <table class="breakdown">
+          <thead><tr><th>Measure</th><th>How it is counted</th></tr></thead>
+          <tbody>
+            <tr><td>Scheduled calls</td><td>Shops on the salesman&rsquo;s beats for each day counted</td></tr>
+            <tr><td>Calls</td><td>Shops with a recorded visit (order, no order or closed), on route or off</td></tr>
+            <tr><td>Coverage</td><td>Scheduled shops that got a visit &divide; scheduled calls</td></tr>
+            <tr><td>Productive calls</td><td>Calls where an order with at least one line was taken</td></tr>
+            <tr><td>Strike rate</td><td>Productive calls &divide; calls</td></tr>
+            <tr><td>Lines sold</td><td>Order lines across productive calls (one product on one order = one line)</td></tr>
+            <tr><td>Lines per call (LPC)</td><td>Lines sold &divide; productive calls</td></tr>
+            <tr><td>Drop size</td><td>Order value before tax &divide; productive calls</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Worked example</h2>
+        <p>Ravi&rsquo;s Monday is two beats, four shops. Bus Stand Bakery orders 12 soap at &#8377;32.50 and 6 tea at &#8377;110; Ganesh Stores gives no order; Balaji Kirana is shut; Kumar Traders is missed; and he drops in on Temple Provisions, on another salesman&rsquo;s beat, for 10 biscuits at &#8377;10.</p>
+        <table class="breakdown">
+          <tbody>
+            <tr><td>Calls / scheduled</td><td class="num">4 / 4</td></tr>
+            <tr><td>Coverage</td><td class="num">3 of 4 = 75.0%</td></tr>
+            <tr><td>Productive calls &middot; strike rate</td><td class="num">2 &middot; 50.0%</td></tr>
+            <tr><td>Lines sold &middot; LPC</td><td class="num">3 &middot; 1.5</td></tr>
+            <tr><td>Order value before tax</td><td class="num">&#8377;1,150</td></tr>
+            <tr><td>Tax at the rates you entered (18%, 5%, 0%)</td><td class="num">&#8377;103.20</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Stock check.</strong> Last week Bus Stand Bakery had 10 soap on the shelf and ordered 24. Today Ravi counts 14. It sold about 10 + 24 &minus; 14 = 20 in a cycle; to start the next cycle holding 20 it needs 6 more, rounded up to one case of 12. The app suggests 12 and shows the working; Ravi can take it or type his own.</p>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>The owner sets up products (price, tax rate, case size), salesmen, beats with their weekdays, and the shops on each beat in walking order.</li>
+          <li>He copies the whole book and sends it to each salesman, who restores it on his phone.</li>
+          <li>On the beat, the salesman opens Today, walks the list, counts the shelf and takes the order at each shop, or records no order or closed.</li>
+          <li>At day end he copies the day report (plain text for a chat) and the day file, and sends both from his own phone.</li>
+          <li>The owner pastes the day file into Import a day. Re-importing the same file changes nothing; a later copy of a visit replaces an earlier one.</li>
+          <li>The Owner tab shows each salesman&rsquo;s productivity and secondary sales by product; Copy orders CSV gives the line-by-line register.</li>
+        </ol>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/Sreenivas-Sadhu-Prabhakara/beatbook-route-secondary-sales.git
+cd beatbook-route-secondary-sales
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # route, stock-check, metrics and merge rules
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode</code></pre>
+
+        <h2>What it stores</h2>
+        <p>One JSON document on the phone holding the products, salesmen, beats, shops and visits. No account, no server, no analytics, and no network calls. Copying between phones is done by you, through the clipboard and your own chat app.</p>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> There is <strong>no server and no live sync</strong>: the owner sees a salesman&rsquo;s day only when the day file is sent and imported. There is no automatic backup &mdash; copy the whole book now and then.</p>
+        <p>It does <strong>not raise GST or VAT invoices</strong> and does not know tax rates: you enter each product&rsquo;s rate, and the tax shown is per order line, rounded to the paisa or centavo, as a guide for your billing software and your reports to principals &mdash; check current rules. It does not track the distributor&rsquo;s own warehouse stock, deliveries, returns, schemes and discounts, credit or collections, and it does not use GPS to prove a visit.</p>
+        <p>The suggested order assumes the last order was delivered in full and that the shop buys this product only from you; when either is not true the suggestion is wrong, which is why it is only a suggestion.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>
